@@ -1,0 +1,16 @@
+designvault/
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+└── src/
+    ├── App.tsx
+    ├── main.tsx
+    └── styles.css
